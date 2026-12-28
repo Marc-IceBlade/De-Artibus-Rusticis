@@ -35,8 +35,12 @@ public class SeasoningProperties
 
     /// <summary>
     /// Nutrition properties that override nutritionPropertiesWhenInMeal.
+    /// 
+    /// Used as a fallback if NutritionPropertiesByRecipeCode is present.
     /// </summary>
     public FoodNutritionProperties? NutritionProperties;
+
+    public Dictionary<string, FoodNutritionProperties>? NutritionPropertiesByRecipeCode;
 
     public void SetIngredientStackSize(ref ItemStack stack)
     {
@@ -108,7 +112,7 @@ public static class CollectibleObjectSeasoningPatch
             && priority == EnumMergePriority.DirectMerge
             && SeasoningUtil.ContentStackForSeasoning(sourceStack) is ItemStack seasoningStack
             && seasoningStack.ResolveBlockOrItem(___api.World)
-            && seasoningStack.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() != null
+            && seasoningStack.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() != null
             && !sinkStack.Attributes.HasAttribute("seasoning")
             && sinkStack.Attributes.GetDecimal("quantityServings") > 0
             && sinkStack.Attributes.HasAttribute("recipeCode"))
@@ -133,7 +137,7 @@ public static class CollectibleObjectSeasoningPatch
             && op.CurrentPriority == EnumMergePriority.DirectMerge
             && SeasoningUtil.ContentStackForSeasoning(sourceStack) is ItemStack seasoningStack
             && seasoningStack.ResolveBlockOrItem(op.World)
-            && seasoningStack.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
+            && seasoningStack.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
             && !sinkStack.Attributes.HasAttribute("seasoning")
             && sinkStack.Attributes.GetDecimal("quantityServings") > 0
             && sinkStack.Attributes.HasAttribute("recipeCode"))
@@ -244,7 +248,7 @@ public static class BlockMealSeasoningPatch
 
         if (SeasoningUtil.ContentStackForSeasoning(heldStack) is ItemStack seasoningStack
             && seasoningStack.ResolveBlockOrItem(be.Api.World)
-            && seasoningStack.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
+            && seasoningStack.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
             && !mealStack.Attributes.HasAttribute("seasoning")
             && mealStack.Attributes.GetDecimal("quantityServings") > 0
             && mealStack.Attributes.HasAttribute("recipeCode"))
@@ -338,12 +342,14 @@ public static class BlockMealSeasoningPatch
         if (mealStack.Attributes.GetItemstack("seasoning") is not ItemStack seasoningStack) return;
         if (!seasoningStack.ResolveBlockOrItem(world)) return;
         if (!mealStack.Attributes.HasAttribute("recipeCode")) return;
-        if (seasoningStack?.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is not SeasoningProperties seasoningProps) return;
+        if (seasoningStack?.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is not SeasoningProperties seasoningProps) return;
         if (!seasoningProps.CanUseOnRecipe(mealStack.Attributes.GetString("recipeCode"))) return;
 
         seasoningProps.SetIngredientStackSize(ref seasoningStack);
 
-        FoodNutritionProperties? seasoningNutritionProps = seasoningProps.NutritionProperties;
+        FoodNutritionProperties? seasoningNutritionProps = null;
+        seasoningProps.NutritionPropertiesByRecipeCode?.TryGetValue(mealStack.Attributes.GetString("recipeCode"), out seasoningNutritionProps);
+        seasoningNutritionProps ??= seasoningProps.NutritionProperties;
         seasoningNutritionProps ??= BlockMeal.GetIngredientStackNutritionProperties(world, seasoningStack, forEntity);
         if (seasoningNutritionProps == null) return;
 
@@ -524,7 +530,7 @@ public static class BlockCookedContainerBaseSeasoningPatch
 
         if (SeasoningUtil.ContentStackForSeasoning(heldStack) is ItemStack seasoningStack
         && seasoningStack.ResolveBlockOrItem(be.Api.World)
-            && seasoningStack.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
+            && seasoningStack.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
             && !potStack.Attributes.HasAttribute("seasoning")
             && potStack.Attributes.GetDecimal("quantityServings") > 0
             && potStack.Attributes.HasAttribute("recipeCode"))
@@ -619,7 +625,7 @@ public static class BlockCookedContainerBaseSeasoningPatch
             && sourceStack != null
             && SeasoningUtil.ContentStackForSeasoning(sourceStack) is ItemStack seasoningStack
             && seasoningStack.ResolveBlockOrItem(___api.World)
-            && seasoningStack.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
+            && seasoningStack.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
             && sinkStack.Attributes.HasAttribute("seasoning") == false
             && sinkStack.Attributes.GetDecimal("quantityServings") > 0
             && sinkStack.Attributes.HasAttribute("recipeCode") == true)
@@ -656,7 +662,7 @@ public static class BlockCookedContainerBaseSeasoningPatch
         if (op.CurrentPriority == EnumMergePriority.DirectMerge
             && SeasoningUtil.ContentStackForSeasoning(sourceStack) is ItemStack seasoningStack
             && seasoningStack.ResolveBlockOrItem(op.World)
-            && seasoningStack.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
+            && seasoningStack.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
             && !sinkStack.Attributes.HasAttribute("seasoning")
             && sinkStack.Attributes.GetDecimal("quantityServings") > 0)
         {
@@ -796,7 +802,7 @@ public static class BlockCookedContainerSeasoningPatch
     {
         if (inSlot.Itemstack?.Attributes.GetItemstack("seasoning") is ItemStack seasoning
             && seasoning.ResolveBlockOrItem(world)
-            && seasoning.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps)
+            && seasoning.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps)
         {
             dsc.AppendLine(Lang.Get("deartibusrusticis:meal-seasoned", Lang.Get(seasoningProps.Verb, SeasoningUtil.LangKeyForStack(seasoning).ToLowerInvariant())));
         }
@@ -942,7 +948,7 @@ public static class BlockFirepitSeasoningPatch
 
         if (SeasoningUtil.ContentStackForSeasoning(heldSlot.Itemstack) is ItemStack seasoningStack
             && seasoningStack.ResolveBlockOrItem(world)
-            && seasoningStack.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
+            && seasoningStack.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
             && potSlot.Itemstack?.Attributes.HasAttribute("seasoning") == false
             && potSlot.Itemstack.Attributes.GetDecimal("quantityServings") > 0)
         {
@@ -1011,7 +1017,7 @@ public static class BlockFirepitSeasoningPatch
                 "{0} added {1}x{2} seasoning to cooked container with {3} meals with recipe {4} in firepit at {5}",
                 byPlayer.PlayerName,
                 totalSeasoning,
-                seasoningStackForAudit?.Collectible.Code ?? "<seasoning code not found>",
+                seasoningStackForAudit?.Collectible?.Code ?? "<seasoning code not found>",
                 servings,
                 potSlot.Itemstack.Attributes["recipeCode"],
                 bef.Pos
