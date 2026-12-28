@@ -145,8 +145,8 @@
     	"op": "addmerge",
     	"path": "/0/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "pemmican:medbrew-*"},
-			{ "type": "item", "code": "pemmican:beer-*"}
+			{ "type": "item", "code": "pemmican:medbrew-fine"},
+			{ "type": "item", "code": "pemmican:beer-ale"}
 		],
     	"file": "deartibusrusticis:recipes/cooking/fig-roast.json",
 		"dependsOn": [{"modid": "longtermfood"}],
@@ -158,8 +158,8 @@
     	"op": "addmerge",
     	"path": "/0/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "pemmican:medbrew-*"},
-			{ "type": "item", "code": "pemmican:beer-*"}
+			{ "type": "item", "code": "pemmican:medbrew-fine"},
+			{ "type": "item", "code": "pemmican:beer-ale"}
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "longtermfood"}],
@@ -169,8 +169,8 @@
     	"op": "addmerge",
     	"path": "/1/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "pemmican:medbrew-*"},
-			{ "type": "item", "code": "pemmican:beer-*"}
+			{ "type": "item", "code": "pemmican:medbrew-fine"},
+			{ "type": "item", "code": "pemmican:beer-ale"}
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "longtermfood"}],
@@ -180,8 +180,8 @@
     	"op": "addmerge",
     	"path": "/2/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "pemmican:medbrew-*"},
-			{ "type": "item", "code": "pemmican:beer-*"}
+			{ "type": "item", "code": "pemmican:medbrew-fine"},
+			{ "type": "item", "code": "pemmican:beer-ale"}
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "longtermfood"}],
@@ -191,8 +191,8 @@
     	"op": "addmerge",
     	"path": "/3/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "pemmican:medbrew-*"},
-			{ "type": "item", "code": "pemmican:beer-*"}
+			{ "type": "item", "code": "pemmican:medbrew-fine"},
+			{ "type": "item", "code": "pemmican:beer-ale"}
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "longtermfood"}],
@@ -202,8 +202,8 @@
     	"op": "addmerge",
     	"path": "/6/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "pemmican:medbrew-*"},
-			{ "type": "item", "code": "pemmican:beer-*"}
+			{ "type": "item", "code": "pemmican:medbrew-fine"},
+			{ "type": "item", "code": "pemmican:beer-ale"}
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "longtermfood"}],
@@ -213,8 +213,8 @@
     	"op": "addmerge",
     	"path": "/8/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "pemmican:medbrew-*"},
-			{ "type": "item", "code": "pemmican:beer-*"}
+			{ "type": "item", "code": "pemmican:medbrew-fine"},
+			{ "type": "item", "code": "pemmican:beer-ale"}
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "longtermfood"}],
@@ -226,8 +226,8 @@
     	"op": "addmerge",
     	"path": "/1/ingredients/1/validStacks",
     	"value": [
-			{ "type": "item", "code": "pemmican:medbrew-*"},
-			{ "type": "item", "code": "pemmican:beer-*"}
+			{ "type": "item", "code": "pemmican:medbrew-fine"},
+			{ "type": "item", "code": "pemmican:beer-ale"}
 		],
     	"file": "deartibusrusticis:recipes/cooking/substitutes.json",
 		"dependsOn": [{"modid": "longtermfood"}],

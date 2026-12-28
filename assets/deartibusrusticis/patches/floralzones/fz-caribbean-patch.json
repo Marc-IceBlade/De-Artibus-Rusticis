@@ -5,8 +5,11 @@
 		"file": "deartibusrusticis:recipes/cooking/sauerkraut.json",
 		"path": "/ingredients/1/validStacks",
 		"value": [
-            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-*" }
-            
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     "side": "server",
 	"dependsOn": [ { "modid": "floralzonescaribbeanregion" } ]
@@ -31,7 +34,11 @@
 		  "file": "deartibusrusticis:recipes/cooking/compost.json",
 		  "path": "/ingredients/0/validStacks",
 		  "value": [
-            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-*",  shapeElement: "bowl/sweetener" }
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     "side": "server",
     "dependsOn": [ { "modid": "floralzonescaribbeanregion" } ]
@@ -81,7 +88,11 @@
 		"file": "deartibusrusticis:recipes/cooking/poach.json",
 		"path": "/ingredients/1/validStacks",
 		"value": [
-	        { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-*", "shapeElement": "bowl/alcohol" }
+	        { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     "side": "server",
 	"dependsOn": [ { "modid": "floralzonescaribbeanregion" } ]
@@ -376,7 +387,11 @@
     	"op": "addmerge",
     	"path": "/0/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/fig-roast.json",
 		"dependsOn": [{"modid": "floralzonescaribbeanregion"}],
@@ -388,7 +403,11 @@
     	"op": "addmerge",
     	"path": "/0/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescaribbeanregion"}],
@@ -398,7 +417,11 @@
     	"op": "addmerge",
     	"path": "/1/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescaribbeanregion"}],
@@ -408,7 +431,11 @@
     	"op": "addmerge",
     	"path": "/2/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescaribbeanregion"}],
@@ -418,7 +445,11 @@
     	"op": "addmerge",
     	"path": "/3/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescaribbeanregion"}],
@@ -428,7 +459,11 @@
     	"op": "addmerge",
     	"path": "/6/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescaribbeanregion"}],
@@ -438,7 +473,11 @@
     	"op": "addmerge",
     	"path": "/8/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescaribbeanregion"}],
@@ -450,7 +489,11 @@
     	"op": "addmerge",
     	"path": "/1/ingredients/1/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/substitutes.json",
 		"dependsOn": [{"modid": "floralzonescaribbeanregion"}],
@@ -495,7 +538,11 @@
 		"file": "deartibusrusticis:recipes/cooking/paynefondewe.json",
 		"path": "/ingredients/1/validStacks",
 		"value": [
-           { type: "item", code: "floralzonescaribbeanregion:ciderportion-*"}
+           { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-agavetequilana" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-monsteradeliciosa" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-sabalpalmetto" },
+            { "type": "item", "code": "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis" }
 		],
     "side": "server",
 	"dependsOn": [ { "modid": "floralzonescaribbeanregion" } ]

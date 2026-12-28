@@ -193,8 +193,8 @@
 		  "file": "deartibusrusticis:recipes/cooking/sauerkraut.json",
 		  "path": "/ingredients/1/validStacks",
 		  "value": [
-            { "type": "item", "code": "pemmican:meadbrew-*" },
-			 { "type": "item", "code": "pemmican:beer-*" }
+            { "type": "item", "code": "pemmican:medbrew-*" },
+			 { "type": "item", "code": "pemmican:beer-ale" }
 		],
     "side": "server",
     "dependsOn": [ { "modid": "longtermfood" } ]
@@ -249,8 +249,8 @@
 		"file": "deartibusrusticis:recipes/cooking/compost.json",
 		"path": "/ingredients/0/validStacks",
 		"value": [
-            { "type": "item", "code": "pemmican:medbrew-*", "shapeElement": "bowl/sweetener", "textureMapping": ["topping", "honey"] },
-			{ "type": "item", "code": "pemmican:beer-*", "shapeElement": "bowl/sweetener", "textureMapping": ["topping", "honey"] },
+            { "type": "item", "code": "pemmican:medbrew-fine", "shapeElement": "bowl/sweetener", "textureMapping": ["topping", "honey"] },
+			{ "type": "item", "code": "pemmican:beer-ale", "shapeElement": "bowl/sweetener", "textureMapping": ["topping", "honey"] },
 			{ "type": "item", "code": "pemmican:syrup-*", "shapeElement": "bowl/sweetener", "textureMapping": ["topping", "honey"] }
 		],
     "side": "server",
@@ -303,8 +303,8 @@
 		"file": "deartibusrusticis:recipes/cooking/poach.json",
 		"path": "/ingredients/1/validStacks",
 		"value": [
-            { "type": "item", "code": "pemmican:medbrew-*", "shapeElement": "bowl/sweetener", "textureMapping": ["topping", "honey"] },
-			{ "type": "item", "code": "pemmican:beer-*", "shapeElement": "bowl/sweetener", "textureMapping": ["topping", "honey"] }
+            { "type": "item", "code": "pemmican:medbrew-fine", "shapeElement": "bowl/sweetener", "textureMapping": ["topping", "honey"] },
+			{ "type": "item", "code": "pemmican:beer-ale", "shapeElement": "bowl/sweetener", "textureMapping": ["topping", "honey"] }
 		],
     "side": "server",
     "dependsOn": [ { "modid": "longtermfood" } ]
@@ -354,8 +354,8 @@
 		"file": "deartibusrusticis:recipes/cooking/paynefondewe.json",
 		"path": "/ingredients/1/validStacks",
 		"value": [
-            { "type": "item", "code": "pemmican:medbrew-*"},
-			{ "type": "item", "code": "pemmican:beer-*"}
+            { "type": "item", "code": "pemmican:medbrew-fine"},
+			{ "type": "item", "code": "pemmican:beer-ale"}
 		],
     "side": "server",
 	"dependsOn": [ { "modid": "longtermfood" } ]

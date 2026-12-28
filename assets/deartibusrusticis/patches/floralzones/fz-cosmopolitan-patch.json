@@ -5,7 +5,10 @@
 		"file": "deartibusrusticis:recipes/cooking/sauerkraut.json",
 		"path": "/ingredients/1/validStacks",
 		"value": [
-            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-*" }
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
             
 		],
     "side": "server",
@@ -38,7 +41,10 @@
 		  "file": "deartibusrusticis:recipes/cooking/compost.json",
 		  "path": "/ingredients/0/validStacks",
 		  "value": [
-            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-*",  shapeElement: "bowl/sweetener" }
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
 		],
     "side": "server",
     "dependsOn": [ { "modid": "floralzonescosmopolitanregion" } ]
@@ -101,7 +107,10 @@
 		"file": "deartibusrusticis:recipes/cooking/poach.json",
 		"path": "/ingredients/1/validStacks",
 		"value": [
-	        { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-*", "shapeElement": "bowl/alcohol" }
+	        { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
 		],
     "side": "server",
 	"dependsOn": [ { "modid": "floralzonescosmopolitanregion" } ]
@@ -672,7 +681,10 @@
     	"op": "addmerge",
     	"path": "/0/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/fig-roast.json",
 		"dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
@@ -684,7 +696,10 @@
     	"op": "addmerge",
     	"path": "/0/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
@@ -694,7 +709,10 @@
     	"op": "addmerge",
     	"path": "/1/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
@@ -704,7 +722,10 @@
     	"op": "addmerge",
     	"path": "/2/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
@@ -714,7 +735,10 @@
     	"op": "addmerge",
     	"path": "/3/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
@@ -724,7 +748,10 @@
     	"op": "addmerge",
     	"path": "/6/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
@@ -734,7 +761,10 @@
     	"op": "addmerge",
     	"path": "/8/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
@@ -746,7 +776,10 @@
     	"op": "addmerge",
     	"path": "/1/ingredients/1/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/substitutes.json",
 		"dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
@@ -791,7 +824,10 @@
 		"file": "deartibusrusticis:recipes/cooking/paynefondewe.json",
 		"path": "/ingredients/1/validStacks",
 		"value": [
-           { type: "item", code: "floralzonescosmopolitanregion:ciderportion-*"}
+           { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-caricapapaya" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-empetrumnigrum" },
+            { "type": "item", "code": "floralzonescosmopolitanregion:ciderportion-juniperuscommunis" }
 		],
     "side": "server",
 	"dependsOn": [ { "modid": "floralzonescosmopolitanregion" } ]

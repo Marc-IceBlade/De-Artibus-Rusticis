@@ -9,8 +9,15 @@
 		impactDamageMul: 5,
 		attachmentAreas: {
 			"up": { x1: 7, y1: 0, z1: 7, x2: 8, y2: 0, z2: 8 }
+			}
+	 	}
+		},
+		{
+			"name": "Unstable",
+			"properties": {
+			"attachedToFaces": [ "up" ]
+			}
 		}
-	 }}
     ],
 	attributes: {
 		dryRate: 8

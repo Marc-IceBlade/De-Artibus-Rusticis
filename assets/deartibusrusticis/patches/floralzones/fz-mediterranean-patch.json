@@ -5,8 +5,8 @@
 		"file": "deartibusrusticis:recipes/cooking/sauerkraut.json",
 		"path": "/ingredients/1/validStacks",
 		"value": [
-            { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-*" }
-            
+            { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+            { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" } 
 		],
     "side": "server",
 	"dependsOn": [ { "modid": "floralzonesmediterraneanregion" } ]
@@ -38,7 +38,8 @@
 		  "file": "deartibusrusticis:recipes/cooking/compost.json",
 		  "path": "/ingredients/0/validStacks",
 		  "value": [
-            { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-*",  shapeElement: "bowl/sweetener" }
+            { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+            { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" }
 		],
     "side": "server",
     "dependsOn": [ { "modid": "floralzonesmediterraneanregion" } ]
@@ -91,7 +92,8 @@
 		"file": "deartibusrusticis:recipes/cooking/poach.json",
 		"path": "/ingredients/1/validStacks",
 		"value": [
-	        { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-*", "shapeElement": "bowl/alcohol" }
+	        { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+          { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" }
 		],
     "side": "server",
 	"dependsOn": [ { "modid": "floralzonesmediterraneanregion" } ]
@@ -295,7 +297,8 @@
     	"op": "addmerge",
     	"path": "/0/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+          { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/fig-roast.json",
 		"dependsOn": [{"modid": "floralzonesmediterraneanregion"}],
@@ -307,7 +310,8 @@
     	"op": "addmerge",
     	"path": "/0/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+          { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonesmediterraneanregion"}],
@@ -317,7 +321,8 @@
     	"op": "addmerge",
     	"path": "/1/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+          { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonesmediterraneanregion"}],
@@ -327,7 +332,8 @@
     	"op": "addmerge",
     	"path": "/2/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+          { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonesmediterraneanregion"}],
@@ -337,7 +343,8 @@
     	"op": "addmerge",
     	"path": "/3/ingredients/3/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+          { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonesmediterraneanregion"}],
@@ -347,7 +354,8 @@
     	"op": "addmerge",
     	"path": "/6/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+          { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonesmediterraneanregion"}],
@@ -357,7 +365,8 @@
     	"op": "addmerge",
     	"path": "/8/ingredients/2/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+          { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/sauces.json",
 		"dependsOn": [{"modid": "floralzonesmediterraneanregion"}],
@@ -369,7 +378,8 @@
     	"op": "addmerge",
     	"path": "/1/ingredients/1/validStacks",
     	"value": [
-			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-*"}
+			{ "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+          { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" }
 		],
     	"file": "deartibusrusticis:recipes/cooking/substitutes.json",
 		"dependsOn": [{"modid": "floralzonesmediterraneanregion"}],
@@ -404,7 +414,8 @@
 		"file": "deartibusrusticis:recipes/cooking/paynefondewe.json",
 		"path": "/ingredients/1/validStacks",
 		"value": [
-           { type: "item", code: "floralzonesmediterraneanregion:ciderportion-*"}
+           { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-red" },
+          { "type": "item", "code": "floralzonesmediterraneanregion:ciderportion-vitisvinifera-whute" }
 		],
     "side": "server",
 	"dependsOn": [ { "modid": "floralzonesmediterraneanregion" } ]

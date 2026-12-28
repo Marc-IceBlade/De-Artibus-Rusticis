@@ -17,7 +17,7 @@
 		{ type: "item", code: "game:vinegarportion", litres: 1, consumeLitres: 1 },
 		{ type: "item", code: "deartibusrusticis:processed-*", name: "vegetable", quantity: 1, allowedVariants: ["lettuce", "ginger", "lovageroot" ] }
 	],
-	output: { type: "item", code: "deartibusrusticis:processed-{vegetable}", stackSize: 1 }
+	output: { type: "item", code: "deartibusrusticis:pickledprocessed-{vegetable}", stackSize: 1 }
   },
   {
 	enabled: false,

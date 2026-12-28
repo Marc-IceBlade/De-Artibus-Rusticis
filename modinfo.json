@@ -3,8 +3,8 @@
   "modid": "deartibusrusticis",
   "name": "De Artibus Rusticis",
   "authors": [
-    "Marc IceBlade"
+    "Marc IceBlade, Lazula"
   ],
-  "description": "Adds 19 new crops and 5 meals inspired by medieval European agriculture.",
-  "version": "0.9.71"
+  "description": "Adds 30 new crops and 5 meals inspired by medieval European agriculture.",
+  "version": "1.0.0"
 }

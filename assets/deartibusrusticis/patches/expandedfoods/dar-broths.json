@@ -19,11 +19,11 @@
 		  "file": "deartibusrusticis:recipes/cooking/springtimesoup.json",
 		  "path": "/ingredients/0/validStacks",
 		  "value": [
-            { "type": "item", "code": "deartibusrusticis:chickenbrothportion",  shapeElement: "bowl/base"},
-      			{ "type": "item", "code": "deartibusrusticis:fishbrothportion",  shapeElement: "bowl/base" },
-     			{ "type": "item", "code": "deartibusrusticis:vegetablebrothportion",  shapeElement: "bowl/base" },
-      			{ "type": "item", "code": "deartibusrusticis:meatbrothportion",  shapeElement: "bowl/base" },
-      			{ "type": "item", "code": "deartibusrusticis:marrowbrothportion",  shapeElement: "bowl/base" }
+            { "type": "item", "code": "deartibusrusticis:chickenbrothportion", "shapeElement": "bowl/broth/*", "textureMapping": [ "water", "chicken-stock" ]},
+      			{ "type": "item", "code": "deartibusrusticis:fishbrothportion", "shapeElement": "bowl/broth/*", "textureMapping": [ "water", "fish-stock" ] },
+     			{ "type": "item", "code": "deartibusrusticis:vegetablebrothportion", "shapeElement": "bowl/broth/*", "textureMapping": [ "water", "vegetable-stock" ] },
+      			{ "type": "item", "code": "deartibusrusticis:meatbrothportion", "shapeElement": "bowl/broth/*", "textureMapping": [ "water", "meat-stock" ] },
+      			{ "type": "item", "code": "deartibusrusticis:marrowbrothportion", "shapeElement": "bowl/broth/*", "textureMapping": [ "water", "marrow-stock" ] }
 
 		],
     "side": "server",

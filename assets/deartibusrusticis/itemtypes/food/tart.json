@@ -116,9 +116,9 @@
 		}
 	},
 	nutritionPropsByType: {
-		"*-herb-partbaked": { satiety: 250, foodcategory: "Vegetable" },
-		"*-herb-perfect": { satiety: 375, foodcategory: "Vegetable" },
-		"*-herb-charred": { satiety: 300, foodcategory: "Vegetable" },
+		"*-greens-partbaked": { satiety: 250, foodcategory: "Vegetable" },
+		"*-greens-perfect": { satiety: 375, foodcategory: "Vegetable" },
+		"*-greens-charred": { satiety: 300, foodcategory: "Vegetable" },
 		
 		"*-nut-partbaked": { satiety: 325, foodcategory: "Protein" },
 		"*-nut-perfect": { satiety: 525, foodcategory: "Protein" },
