@@ -76,6 +76,11 @@
 	"block-metalherbrack-silver": "Silver herb drying rack",
 	"block-metalherbrack-gold": "Gold herb drying rack",
 
+    "blockhelp-herbrack-add-one": "Add one",
+	"blockhelp-herbrack-add-bulk": "Add many",
+	"blockhelp-herbrack-remove-one": "Remove one",
+	"blockhelp-herbrack-remove-bulk": "Remove many",
+
 	"block-herbcurdbundle": "Curd bundle (herb cheese)",
 	"block-spicecurdbundle": "Spice bundle (herb cheese)",
 
