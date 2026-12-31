@@ -19,8 +19,6 @@ public class BlockEntityHerbRack : BlockEntityDisplay, ITexPositionSource
     public override string InventoryClassName => "herbrack";
     public override string AttributeTransformCode => "herbRackTransform";
 
-    public MeshData? mesh = null;
-
     public BlockEntityHerbRack()
     {
         inventory = new InventoryDisplayed(this, 12, "herbrack-0", null, null);
@@ -95,7 +93,13 @@ public class BlockEntityHerbRack : BlockEntityDisplay, ITexPositionSource
 
     protected override string getMeshCacheKey(ItemSlot slot)
     {
-        return $"herbRackShape-{slot.Itemstack?.Collectible.Code.ToShortString()}-{slot.Itemstack?.StackSize}";
+        return $"herbRackShape-{slot.Itemstack?.Collectible.Code}-{slot.Itemstack?.StackSize}";
+    }
+
+    public override bool OnTesselation(ITerrainMeshPool mesher, ITesselatorAPI tessThreadTesselator)
+    {
+        updateMeshes();
+        return base.OnTesselation(mesher, tessThreadTesselator);
     }
 
     Vec3d? dropPos;
@@ -132,16 +136,16 @@ public class BlockEntityHerbRack : BlockEntityDisplay, ITexPositionSource
     private float Inventory_OnAcquireTransitionSpeed(EnumTransitionType transType, ItemStack stack, float baseMul)
     {
         if (Api == null) return 1;
-        if (transType == EnumTransitionType.Cure) return Block.Attributes["cureRate"].AsFloat(3);
-        if (transType == EnumTransitionType.Dry) return Block.Attributes["dryRate"].AsFloat(8);
+        if (transType == EnumTransitionType.Cure) return Block.Attributes?["cureRate"].AsFloat(3) ?? 3;
+        if (transType == EnumTransitionType.Dry) return Block.Attributes?["dryRate"].AsFloat(8) ?? 8;
         return baseMul;
     }
 
     private bool TryPut(ItemSlot slot, BlockSelection blockSel, bool bulk)
     {
         int index = blockSel.SelectionBoxIndex;
-        int maxStackSize = inventory[index].Itemstack?.ItemAttributes["herbRackStackSize"].AsInt(inventory[index].MaxSlotStackSize) ?? inventory[index].MaxSlotStackSize;
-        int count = bulk ? slot.Itemstack?.ItemAttributes["herbRackBulkMoveCount"].AsInt(maxStackSize) ?? maxStackSize : 1;
+        int maxStackSize = inventory[index].Itemstack?.ItemAttributes?["herbRackStackSize"].AsInt(inventory[index].MaxSlotStackSize) ?? inventory[index].MaxSlotStackSize;
+        int count = bulk ? slot.Itemstack?.ItemAttributes?["herbRackBulkMoveCount"].AsInt(maxStackSize) ?? maxStackSize : 1;
         count = Math.Min(count, maxStackSize - inventory[index].StackSize);
 
         if (count > 0 && slot.TryPutInto(Api.World, inventory[index], count) > 0)
@@ -158,8 +162,8 @@ public class BlockEntityHerbRack : BlockEntityDisplay, ITexPositionSource
     {
         int index = blockSel.SelectionBoxIndex;
         bool bulk = byPlayer.Entity.Controls.CtrlKey;
-        int maxStackSize = inventory[index].Itemstack?.ItemAttributes["herbRackStackSize"].AsInt(inventory[index].MaxSlotStackSize) ?? inventory[index].MaxSlotStackSize;
-        int count = bulk ? inventory[index].Itemstack?.ItemAttributes["herbRackBulkMoveCount"].AsInt(maxStackSize) ?? maxStackSize : 1;
+        int maxStackSize = inventory[index].Itemstack?.ItemAttributes?["herbRackStackSize"].AsInt(inventory[index].MaxSlotStackSize) ?? inventory[index].MaxSlotStackSize;
+        int count = bulk ? inventory[index].Itemstack?.ItemAttributes?["herbRackBulkMoveCount"].AsInt(maxStackSize) ?? maxStackSize : 1;
 
         if (!inventory[index].Empty)
         {
